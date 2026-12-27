@@ -66,9 +66,10 @@ def who(ctx: Context):
 @tool
 def search_restaurants(ctx: Context, cuisine: str | None = None, max_price: int | None = None,
                        min_rating: float = 0, max_eta: int | None = None, min_spice: int = 0,
-                       veg_only: bool = False) -> list[Restaurant]:
-    """Open restaurants in the user's city with dishes safe for their diet and allergies."""
-    return catalog.search(who(ctx), cuisine, max_price, min_rating, max_eta, min_spice, veg_only)
+                       veg_only: bool = False, query: str | None = None) -> list[Restaurant]:
+    """Open restaurants in the user's city with dishes safe for their diet and allergies.
+    query filters by words in the dish name, e.g. biryani."""
+    return catalog.search(who(ctx), cuisine, max_price, min_rating, max_eta, min_spice, veg_only, query)
 
 @tool
 def get_menu(ctx: Context, restaurant_id: str) -> list[Dish]:

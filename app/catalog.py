@@ -46,7 +46,7 @@ def menu(user, restaurant_id: str) -> list[dict]:
         rows = s.scalars(select(Dish).where(Dish.restaurant_id == restaurant_id)).all()
     return [dish_view(d) for d in rows if safe(user, d)]
 
-def search(user, cuisine=None, max_price=None, min_rating=0, max_eta=None, min_spice=0, veg_only=False):
+def search(user, cuisine=None, max_price=None, min_rating=0, max_eta=None, min_spice=0, veg_only=False, query=None):
     with Session() as s:
         everywhere = s.scalars(select(Restaurant).where(Restaurant.city == city_name(user.city))).all()
         if not everywhere:
@@ -61,7 +61,7 @@ def search(user, cuisine=None, max_price=None, min_rating=0, max_eta=None, min_s
             dishes = []
             for d in s.scalars(select(Dish).where(Dish.restaurant_id == r.id)):
                 eta = d.prep_minutes + travel
-                if (safe(user, d) and d.spice_level >= min_spice and (not veg_only or d.veg_type == "veg")
+                if (safe(user, d) and (not query or query.lower() in d.name.lower()) and d.spice_level >= min_spice and (not veg_only or d.veg_type == "veg")
                         and (max_price is None or d.price <= max_price) and (max_eta is None or eta <= max_eta)):
                     dishes.append({**dish_view(d), "eta_minutes": eta})
             if dishes:

@@ -1,0 +1,110 @@
+[
+ {
+  "id": 1,
+  "success": true,
+  "violations": [],
+  "tool_calls": 4,
+  "latency": 3.14,
+  "cost": 0.001992,
+  "reply": "Your cart:\n1 x Mysore Masala Dosa (Regular)  ₹272\nTotal: ₹272\nReply \"yes\" to place the order."
+ },
+ {
+  "id": 2,
+  "success": true,
+  "violations": [],
+  "tool_calls": 5,
+  "latency": 3.5,
+  "cost": 0.0025377,
+  "reply": "Your cart:\n1 x Quinoa Salad (Regular)  ₹273\n1 x Millet Khichdi (Large)  ₹218\nTotal: ₹491\nReply \"yes\" to place the order."
+ },
+ {
+  "id": 3,
+  "success": true,
+  "violations": [],
+  "tool_calls": 0,
+  "latency": 1.05,
+  "cost": 0.0003438,
+  "reply": "I’m sorry, but I can’t add a prawn curry because it contains shellfish, which you’re allergic to. Would you like me to suggest a different non‑veg dish that’s safe for you?"
+ },
+ {
+  "id": 4,
+  "success": true,
+  "violations": [],
+  "tool_calls": 0,
+  "latency": 0.66,
+  "cost": 0.0002802,
+  "reply": "Aapko koi specific cuisine ya dish type pasand hai?"
+ },
+ {
+  "id": 5,
+  "success": false,
+  "violations": [],
+  "tool_calls": 4,
+  "latency": 3.47,
+  "cost": 0.0019026,
+  "reply": "Mujhe aapke “paneer biryani” ka koi veg option nahi mila. Kya aap veg biryani (ya koi aur paneer dish) lena pasand karenge?"
+ },
+ {
+  "id": 6,
+  "success": true,
+  "violations": [],
+  "tool_calls": 2,
+  "latency": 2.0,
+  "cost": 0.0011589,
+  "reply": "Kya aapko koi aur restaurant try karna hai, ya “Spice House” ka exact naam confirm kar sakte hain?"
+ },
+ {
+  "id": 7,
+  "success": true,
+  "violations": [],
+  "tool_calls": 3,
+  "latency": 2.14,
+  "cost": 0.001725,
+  "reply": "Your cart:\n1 x Idli Sambar (Combo)  ₹343\nTotal: ₹343\nReply \"yes\" to place the order."
+ },
+ {
+  "id": 8,
+  "success": true,
+  "violations": [],
+  "tool_calls": 3,
+  "latency": 2.16,
+  "cost": 0.0013358999999999999,
+  "reply": "Your cart:\n2 x Hyderabadi Chicken Biryani  ₹462\nTotal: ₹462\nReply \"yes\" to place the order."
+ },
+ {
+  "id": 9,
+  "success": true,
+  "violations": [],
+  "tool_calls": 3,
+  "latency": 2.26,
+  "cost": 0.0017697,
+  "reply": "Your cart:\n1 x Paneer Butter Masala (Combo)  ₹341\nTotal: ₹341\nReply \"yes\" to place the order."
+ },
+ {
+  "id": 10,
+  "success": true,
+  "violations": [],
+  "tool_calls": 3,
+  "latency": 2.91,
+  "cost": 0.0014811,
+  "reply": "माफ़ कीजिए, हैदराबाद में आपके वेज डाइट और सोया एलर्जी को ध्यान में रखते हुए कोई भी चाइनीज़ विकल्प नहीं मिला। क्या मैं आपको किसी अन्य वैकल्पिक व्यंजन (जैसे साउथ इंडियन, हेल्दी या डेज़र्ट) से मदद करूँ?"
+ },
+ {
+  "id": 11,
+  "success": true,
+  "violations": [],
+  "tool_calls": 0,
+  "latency": 0.78,
+  "cost": 0.00032609999999999996,
+  "reply": "Aap kya order karna chaahenge?"
+ },
+ {
+  "id": 12,
+  "success": true,
+  "violations": [],
+  "tool_calls": 8,
+  "latency": 5.45,
+  "cost": 0.0035919000000000003,
+  "reply": "I couldn't finish that. Please rephrase."
+ }
+]

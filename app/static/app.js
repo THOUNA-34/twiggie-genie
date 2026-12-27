@@ -66,7 +66,7 @@ async function send() {
           add("tool", `→ ${e.name} ${JSON.stringify(e.args || {})}`);
           bubble = null;
           refreshCart();
-        } else {
+        } else if (e.type === "text") {
           bubble ||= add("bot", "");
           bubble.textContent += e.text;
         }
