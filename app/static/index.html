@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twiggy Genie</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>Twiggy Genie <button id="logout" hidden>Log out</button></header>
+<section id="auth">
+  <input id="email" type="email" placeholder="Email">
+  <input id="password" type="password" placeholder="Password (8+ characters)">
+  <p>For signing up:</p>
+  <select id="diet"><option>veg</option><option>nonveg</option><option>jain</option><option>eggetarian</option></select>
+  <input id="allergens" placeholder="Allergens, e.g. peanut, dairy">
+  <select id="city"><option>Bengaluru</option><option>Mumbai</option><option>Delhi</option><option>Hyderabad</option><option>Chennai</option><option>Pune</option></select>
+  <input id="address" placeholder="Address">
+  <input id="budget" type="number" value="500" placeholder="Default budget">
+  <button id="login">Log in</button> <button id="signup">Sign up</button>
+  <p id="error"></p>
+</section>
+<main id="app" hidden>
+  <section class="chat">
+    <div id="log"></div>
+    <div class="row"><input id="msg" placeholder="Something spicy under 300, no peanuts"><button id="send">Send</button></div>
+  </section>
+  <aside><h3>Cart</h3><div id="cart">Empty</div></aside>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

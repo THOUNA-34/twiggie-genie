@@ -9,6 +9,12 @@ from .guardrails import Blocked
 from fastapi.responses import JSONResponse
 from mcp.server.transport_security import TransportSecuritySettings
 from .mcp_server import mcp
+from pathlib import Path
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
+from . import genie
+
+STATIC = Path(__file__).parent / "static"
 from .db import Base, Session, engine
 from .models import User
 
@@ -127,6 +133,13 @@ def track(order_id: int, user: User = Depends(auth.current_user)):
 @app.post("/api/orders/{order_id}/cancel")
 def cancel(order_id: int, user: User = Depends(auth.current_user)):
     return orders.cancel_order(user, order_id)
+
+app.include_router(genie.router)
+app.mount("/static", StaticFiles(directory=STATIC), name="static")
+
+@app.get("/")
+def home():
+    return FileResponse(STATIC / "index.html")
 
 # Keep this last: it serves /mcp and would hide any route added after it.
 app.mount("/", mcp_app)

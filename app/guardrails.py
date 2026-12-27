@@ -27,7 +27,7 @@ def check_dish(user, dish: dict) -> None:
         raise Blocked(f"Not allowed for a {user.diet} diet")
 
 def check_total(total: int, budget: int, high_value_ok: bool = False) -> None:
+    if total > HIGH_VALUE and not high_value_ok:
+        raise Blocked(f"Total ₹{total} is above ₹{HIGH_VALUE} (budget ₹{budget}); please confirm again")
     if total > budget:
         raise Blocked(f"Total ₹{total} is over your budget of ₹{budget}")
-    if total > HIGH_VALUE and not high_value_ok:
-        raise Blocked(f"Total ₹{total} is above ₹{HIGH_VALUE}; please confirm again")

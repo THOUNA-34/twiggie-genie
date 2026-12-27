@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; }
+body { font-family: system-ui, sans-serif; max-width: 900px; margin: 0 auto; padding: 12px; }
+header { font-size: 1.4rem; font-weight: 700; display: flex; justify-content: space-between; margin-bottom: 12px; }
+input, select, button { font: inherit; padding: 8px; }
+#auth:not([hidden]) { display: grid; gap: 8px; max-width: 360px; }
+#app:not([hidden]) { display: flex; gap: 16px; flex-wrap: wrap; }
+.chat { flex: 2 1 320px; }
+aside { flex: 1 1 200px; white-space: pre-wrap; }
+#log { height: 65vh; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+#log div { white-space: pre-wrap; padding: 8px 12px; border-radius: 8px; border: 1px solid #8884; }
+#log .me { align-self: flex-end; background: #fc800033; }
+#log .tool { font: 0.8rem monospace; opacity: .7; }
+.row { display: flex; gap: 8px; margin-top: 8px; }
+.row input { flex: 1; }
